@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "example-project"
+version = "0.1.0"
+description = "Windows 개발 환경 자동 설정 예제"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
